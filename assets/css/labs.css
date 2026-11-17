@@ -305,8 +305,3 @@ body.lab .cyc:first-child, body.lab .cyc:nth-last-child(2) { border-color: rgba(
   .lab-products .proj-feature .proj-visual { flex: none; border-right: 0; border-bottom: 1px solid var(--border); }
   .lab-products .proj-feature .proj-body { padding: 20px; }
 }
-
-/* spark — vídeo do Explora3D */
-.spark-video { max-width: 1100px; margin: 0 auto; }
-.spark-video video { width: 100%; height: auto; display: block; border-radius: var(--f-r8, 10px); border: 1px solid var(--border); box-shadow: var(--f-shadow8, 0 8px 28px rgba(0,0,0,.35)); background: #000; }
-.spark-video-cap { margin-top: 14px; text-align: center; color: var(--text-dim, #9a9a9a); font-size: .95rem; }
