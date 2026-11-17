@@ -178,16 +178,16 @@
 
 
 
-      'lab.spark.tag': '3D na sala de aula.',
+      'lab.spark.tag': 'Educação para a tecnologia.',
 
 
-      'lab.spark.desc': 'Explora3D: ferramentas gratuitas, atividades prontas e formação de professores para levar a modelação e a impressão 3D à sala de aula, dos 8 aos 14 anos.',
+      'lab.spark.desc': 'Produtos, atividades e consultoria para escolas e professores. Em destaque: Explora3D, 3D na sala de aula dos 8 aos 14 anos.',
 
 
       'lab.spark.c1': 'Explora3D',
 
 
-      'lab.spark.c2': '8–14 anos',
+      'lab.spark.c2': 'consultoria para escolas',
 
 
       'lab.spark.c3': 'formação de professores',
@@ -664,13 +664,13 @@
       'pj.stampforge': 'O meu carimbo: cada aluno desenha um símbolo e o StampForge transforma-o num carimbo pronto a imprimir. Liga desenho, geometria e fabricação numa só atividade.',
 
 
-      'spark.hero.title': 'Primeira aula de <em>3D,</em> sem medo.',
+      'spark.hero.title': 'Educação para a <em>tecnologia.</em>',
 
 
-      'spark.hero.sub': 'Ferramentas gratuitas e atividades prontas para levar a modelação e a impressão 3D à sala de aula, dos 8 aos 14 anos — mesmo para quem nunca modelou.',
+      'spark.hero.sub': 'O vetor do monco para escolas e professores: produtos, atividades e consultoria para levar o 3D, a fabricação digital, o design e a IA para a sala de aula.',
 
 
-      'spark.m.eyebrow': '/ 01 — PORQUE FUNCIONA NA SALA',
+      'spark.m.eyebrow': '/ 02 — PORQUE FUNCIONA NA SALA',
 
 
       'spark.m.h2': 'Pensado para o professor, <em>não para o técnico.</em>',
@@ -712,13 +712,13 @@
       'spark.art.desc': 'Cada ferramenta abre uma porta diferente para pensar em 3D — geometria, raciocínio espacial e resolução de problemas. Guias e desafios incluídos para o professor.',
 
 
-      'spark.wk.eyebrow': '/ 03 — FORMAÇÃO E WORKSHOPS',
+      'spark.wk.eyebrow': '/ 03 — CONSULTORIA E FORMAÇÃO',
 
 
-      'spark.wk.h2': 'Levar o spark <em>para a escola.</em>',
+      'spark.wk.h2': 'Do produto <em>à prática na escola.</em>',
 
 
-      'spark.wk.desc': 'Sessões presenciais para equipas docentes e turmas, ajustadas ao calendário de cada escola.',
+      'spark.wk.desc': 'O Explora3D é gratuito. O nosso trabalho com as escolas é pô-lo a funcionar: preparar as equipas, desenhar as primeiras aulas e acompanhar a implementação.',
 
 
       'spark.w1.h': 'Formação de professores',
@@ -739,27 +739,160 @@
       'spark.w3.p': 'Para professores de todos os ciclos: usar IA para preparar materiais e projetos escolares, com direção humana e sentido crítico. Formato à medida.',
 
 
-      'spark.cta.h2': 'Vamos marcar<br><em>a primeira aula.</em>',
+      'spark.cta.h2': 'Vamos marcar<br><em>uma apresentação.</em>',
 
 
 
 
-      'spark.hero.try': 'Experimentar o Explora3D →',
+      'spark.hero.try': 'Conhecer o Explora3D ↓',
 
 
 
 
-      'spark.hero.book': 'Pedir formação ou workshop',
+      'spark.hero.book': 'Marcar uma apresentação',
 
 
 
 
-      'spark.cta.p': 'Professor: experimente o Explora3D com a sua turma — é gratuito e funciona já. Escola, agrupamento ou centro de formação: escreva-nos e preparamos uma sessão à medida do vosso calendário.',
+      'spark.cta.p': 'Escolas, agrupamentos e centros de formação: mostramos o Explora3D à vossa equipa e preparamos a primeira aula em conjunto. Professores podem experimentar já, gratuitamente.',
 
 
 
 
-      'spark.cta.book': 'Pedir formação ↗',
+      'spark.cta.book': 'Marcar uma apresentação ↗',
+
+
+
+
+
+
+      'spark.cta.try': 'Experimentar o Explora3D →',
+
+
+
+
+
+
+      'spark.n4.p': 'O ciclo experimentar → descartar → repetir, ensinado na prática.',
+
+
+
+
+
+
+      'spark.n4.h': 'Prototipagem ultrarrápida',
+
+
+
+
+
+
+      'spark.n3.p': 'Usar IA para preparar materiais e projetos escolares, com direção humana e sentido crítico.',
+
+
+
+
+
+
+      'spark.n3.h': 'IA na prática docente',
+
+
+
+
+
+
+      'spark.n2.p': 'Do desenho ao objeto: modelação, impressão 3D e corte, com fluxos que uma sala de aula consegue seguir numa sessão.',
+
+
+
+
+
+
+      'spark.n2.h': 'Fabricação digital',
+
+
+
+
+
+
+      'spark.n1.p': 'Guiões para dinamizar ideação com turmas: do desafio ao protótipo testável.',
+
+
+
+
+
+
+      'spark.n1.h': 'Ideação e design thinking',
+
+
+
+
+
+
+      'spark.nx.desc': 'O Spark é o vetor do monco para a educação em tecnologia. O Explora3D é o primeiro produto; seguem-se novas atividades e formações nestas áreas.',
+
+
+
+
+
+
+      'spark.nx.h2': 'Mais do que <em>um produto.</em>',
+
+
+
+
+
+
+      'spark.nx.eyebrow': '/ 04 — O SPARK',
+
+
+
+
+
+
+      'spark.w4.p': 'Planear atividades por ano e disciplina, preparar a impressão e integrar o 3D nos projetos e nos laboratórios digitais da escola.',
+
+
+
+
+
+
+      'spark.w4.h': 'Acompanhamento da implementação',
+
+
+
+
+
+
+      'spark.w0.p': 'Uma sessão para conhecer o Explora3D e decidir por onde começar, com uma primeira aula preparada em conjunto.',
+
+
+
+
+
+
+      'spark.w0.h': 'Apresentação à equipa docente',
+
+
+
+
+
+
+      'spark.ex.desc': 'O primeiro produto do Spark: uma suite gratuita, no navegador, para levar a modelação e a impressão 3D a alunos dos 8 aos 14 anos — mesmo com professores que nunca modelaram.',
+
+
+
+
+
+
+      'spark.ex.h2': 'Explora3D: <em>primeira aula de 3D, sem medo.</em>',
+
+
+
+
+
+
+      'spark.ex.eyebrow': '/ 01 — EM DESTAQUE',
 
 
 
@@ -1505,16 +1638,16 @@
 
 
 
-      'lab.spark.tag': '3D in the classroom.',
+      'lab.spark.tag': 'Education for technology.',
 
 
-      'lab.spark.desc': 'Explora3D: free tools, ready-made activities and teacher training to bring 3D modelling and printing into the classroom, for ages 8 to 14.',
+      'lab.spark.desc': 'Products, activities and consultancy for schools and teachers. Featured: Explora3D, 3D in the classroom for ages 8–14.',
 
 
       'lab.spark.c1': 'Explora3D',
 
 
-      'lab.spark.c2': 'ages 8–14',
+      'lab.spark.c2': 'consultancy for schools',
 
 
       'lab.spark.c3': 'teacher training',
@@ -1841,13 +1974,13 @@
       'pj.stampforge': 'My own stamp: each pupil draws a symbol and StampForge turns it into a print-ready stamp. Connects drawing, geometry and making in a single activity.',
 
 
-      'spark.hero.title': 'A first <em>3D</em> lesson, without fear.',
+      'spark.hero.title': 'Education for <em>technology.</em>',
 
 
-      'spark.hero.sub': 'Free tools and ready-made activities to bring 3D modelling and printing into the classroom, for ages 8 to 14 — even if you have never modelled.',
+      'spark.hero.sub': 'monco’s track for schools and teachers: products, activities and consultancy that bring 3D, digital fabrication, design and AI into the classroom.',
 
 
-      'spark.m.eyebrow': '/ 01 — WHY IT WORKS IN CLASS',
+      'spark.m.eyebrow': '/ 02 — WHY IT WORKS IN CLASS',
 
 
       'spark.m.h2': 'Built for the teacher, <em>not the technician.</em>',
@@ -1889,13 +2022,13 @@
       'spark.art.desc': 'Each tool opens a different door into thinking in 3D — geometry, spatial reasoning and problem solving. Guides and challenges included for the teacher.',
 
 
-      'spark.wk.eyebrow': '/ 03 — TRAINING AND WORKSHOPS',
+      'spark.wk.eyebrow': '/ 03 — CONSULTANCY AND TRAINING',
 
 
-      'spark.wk.h2': 'Bring spark <em>to your school.</em>',
+      'spark.wk.h2': 'From product <em>to practice in school.</em>',
 
 
-      'spark.wk.desc': 'In-person sessions for teaching teams and classes, fitted to each school’s calendar.',
+      'spark.wk.desc': 'Explora3D is free. Our work with schools is making it work: preparing teams, designing the first lessons and supporting the roll-out.',
 
 
       'spark.w1.h': 'Teacher training',
@@ -1916,27 +2049,160 @@
       'spark.w3.p': 'For teachers at every level: using AI to prepare materials and school projects, with human direction and critical sense. Tailored format.',
 
 
-      'spark.cta.h2': 'Let’s book<br><em>the first lesson.</em>',
+      'spark.cta.h2': 'Let’s book<br><em>a presentation.</em>',
 
 
 
 
-      'spark.hero.try': 'Try Explora3D →',
+      'spark.hero.try': 'Discover Explora3D ↓',
 
 
 
 
-      'spark.hero.book': 'Request training or a workshop',
+      'spark.hero.book': 'Book a presentation',
 
 
 
 
-      'spark.cta.p': 'Teachers: try Explora3D with your class — it is free and works right away. Schools and teacher training centres: write to us and we will prepare a session around your calendar.',
+      'spark.cta.p': 'Schools and teacher training centres: we show Explora3D to your team and prepare the first lesson together. Teachers can try it right away, for free.',
 
 
 
 
-      'spark.cta.book': 'Request training ↗',
+      'spark.cta.book': 'Book a presentation ↗',
+
+
+
+
+
+
+      'spark.cta.try': 'Try Explora3D →',
+
+
+
+
+
+
+      'spark.n4.p': 'The experiment → discard → repeat cycle, taught in practice.',
+
+
+
+
+
+
+      'spark.n4.h': 'Ultra-fast prototyping',
+
+
+
+
+
+
+      'spark.n3.p': 'Using AI to prepare materials and school projects, with human direction and critical sense.',
+
+
+
+
+
+
+      'spark.n3.h': 'AI in teaching practice',
+
+
+
+
+
+
+      'spark.n2.p': 'From drawing to object: modelling, 3D printing and cutting, with workflows a class can follow in one session.',
+
+
+
+
+
+
+      'spark.n2.h': 'Digital fabrication',
+
+
+
+
+
+
+      'spark.n1.p': 'Scripts to run ideation with classes: from challenge to testable prototype.',
+
+
+
+
+
+
+      'spark.n1.h': 'Ideation and design thinking',
+
+
+
+
+
+
+      'spark.nx.desc': 'Spark is monco’s track for technology education. Explora3D is the first product; new activities and training in these areas are on the way.',
+
+
+
+
+
+
+      'spark.nx.h2': 'More than <em>one product.</em>',
+
+
+
+
+
+
+      'spark.nx.eyebrow': '/ 04 — SPARK',
+
+
+
+
+
+
+      'spark.w4.p': 'Planning activities by year and subject, preparing printing and bringing 3D into the school’s projects and digital labs.',
+
+
+
+
+
+
+      'spark.w4.h': 'Roll-out support',
+
+
+
+
+
+
+      'spark.w0.p': 'A session to get to know Explora3D and decide where to start, with a first lesson prepared together.',
+
+
+
+
+
+
+      'spark.w0.h': 'Presentation to the teaching team',
+
+
+
+
+
+
+      'spark.ex.desc': 'Spark’s first product: a free browser suite that brings 3D modelling and printing to pupils aged 8 to 14 — even with teachers who have never modelled.',
+
+
+
+
+
+
+      'spark.ex.h2': 'Explora3D: <em>a first 3D lesson, without fear.</em>',
+
+
+
+
+
+
+      'spark.ex.eyebrow': '/ 01 — FEATURED',
 
 
 
