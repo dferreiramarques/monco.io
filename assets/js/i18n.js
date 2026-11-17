@@ -178,19 +178,19 @@
 
 
 
-      'lab.spark.tag': 'Aprendizagens STEAM.',
+      'lab.spark.tag': '3D na sala de aula.',
 
 
-      'lab.spark.desc': 'Atividades, ferramentas e workshops STEAM para alunos e professores: ideação, inovação, design thinking, fabricação digital e IA em formação.',
+      'lab.spark.desc': 'Explora3D: ferramentas gratuitas, atividades prontas e formação de professores para levar a modelação e a impressão 3D à sala de aula, dos 8 aos 14 anos.',
 
 
-      'lab.spark.c1': 'workshops STEAM',
+      'lab.spark.c1': 'Explora3D',
 
 
-      'lab.spark.c2': 'design thinking',
+      'lab.spark.c2': '8–14 anos',
 
 
-      'lab.spark.c3': 'fabricação digital',
+      'lab.spark.c3': 'formação de professores',
 
 
       'lab.spark.c4': 'IA em sala de aula',
@@ -631,10 +631,10 @@
       'r.rbac': 'DOCUMENTAÇÃO · BETA',
 
 
-      'r.3d': 'EDUCAÇÃO · BETA',
+      'r.3d': '1.º CICLO · 2 H · BETA',
 
 
-      'r.stampforge': 'IMPRESSÃO 3D · BETA',
+      'r.stampforge': '2.º CICLO · 90 MIN · BETA',
 
 
       'r.kerf': 'SAMPLER · V1.0',
@@ -658,88 +658,185 @@
       /* spark */
 
 
-      'pj.3d': 'Introduz a modelação para impressão 3D a alunos do 1.º ciclo e a quem nunca modelou: numa sessão de 2 horas, cada um chega à impressão do seu primeiro projecto. Fluxo simples de extrusão e corte, com gestão de projectos pela sala do professor.',
+      'pj.3d': 'A primeira peça impressa em 3D: os alunos desenham em 2D, a cor define a altura, e o modelo fica pronto a imprimir. Numa sessão de 2 horas, cada um chega à impressão do seu primeiro projeto. O professor acompanha os trabalhos da turma numa sala própria.',
 
 
-      'pj.stampforge': 'Editor de carimbos no browser: desenha ou importa SVG e exporta um STL pronto a imprimir em 3D.',
+      'pj.stampforge': 'O meu carimbo: cada aluno desenha um símbolo e o StampForge transforma-o num carimbo pronto a imprimir. Liga desenho, geometria e fabricação numa só atividade.',
 
 
-      'spark.hero.title': 'A estação das <em>aprendizagens STEAM.</em>',
+      'spark.hero.title': 'Primeira aula de <em>3D,</em> sem medo.',
 
 
-      'spark.hero.sub': 'Atividades, ferramentas e workshops STEAM para alunos e professores — capacitação em ideação, inovação, design thinking, fabricação digital e uso de IA em formação e na sala de aula.',
+      'spark.hero.sub': 'Ferramentas gratuitas e atividades prontas para levar a modelação e a impressão 3D à sala de aula, dos 8 aos 14 anos — mesmo para quem nunca modelou.',
 
 
-      'spark.m.eyebrow': '/ 01 — O QUE SE APRENDE AQUI',
+      'spark.m.eyebrow': '/ 01 — PORQUE FUNCIONA NA SALA',
 
 
-      'spark.m.h2': 'Um vetor de <em>conteúdo e aprendizagem.</em>',
+      'spark.m.h2': 'Pensado para o professor, <em>não para o técnico.</em>',
 
 
-      'spark.m.desc': 'O spark concentra a vertente educativa do estúdio: metodologias de design convertidas em experiências de sala de aula.',
+      'spark.m.desc': 'Do primeiro clique ao objeto final numa só sessão, com o que a escola já tem.',
 
 
-      'spark.v1.h': 'Ideação e design thinking',
+      'spark.v1.h': 'No browser, sem instalar',
 
 
-      'spark.v1.p': 'Métodos para transformar uma folha em branco num conceito: brainstorming estruturado, prototipagem rápida e decisão com critério.',
+      'spark.v1.p': 'Funciona nos computadores e tablets da escola. Nada para instalar, nada para configurar.',
 
 
-      'spark.v2.h': 'Fabricação digital',
+      'spark.v2.h': 'Gratuito e de código aberto',
 
 
-      'spark.v2.p': 'Do desenho ao objeto: modelação para impressão 3D e corte, com fluxos que uma sala de aula consegue seguir numa só sessão.',
+      'spark.v2.p': 'Livre para usar em sala de aula. Sem licenças, sem custos por aluno.',
 
 
-      'spark.v3.h': 'IA em formação',
+      'spark.v3.h': 'Com ou sem impressora',
 
 
-      'spark.v3.p': 'Como usar IA para criar materiais, apoiar a aprendizagem e acelerar projetos escolares — com direcção humana e sentido crítico.',
+      'spark.v3.p': 'A aprendizagem acontece no ecrã. Quando a escola tem impressora — incluindo as dos laboratórios de educação digital — os projetos exportam STL pronto a imprimir.',
 
 
-      'spark.v4.h': 'Prototipagem ultrarrápida',
+      'spark.v4.h': 'Sala de aula integrada',
 
 
-      'spark.v4.p': 'O ciclo experimentar → descartar → repetir ensinado na prática: é assim que se cria na era da IA.',
+      'spark.v4.p': 'O professor lança um desafio e partilha um código; os alunos entram, trabalham e entregam. O professor acompanha rascunhos e entregas.',
 
 
-      'spark.art.eyebrow': '/ 02 — ARTEFACTOS',
+      'spark.art.eyebrow': '/ 02 — EXPLORA3D',
 
 
-      'spark.art.h2': 'Artefactos do <em>ciclo.</em>',
+      'spark.art.h2': 'Uma suite, <em>quatro formas de criar.</em>',
 
 
-      'spark.art.desc': 'Ferramentas nascidas de experimentos com alunos e professores. Cada uma serve uma sessão completa de aprendizagem.',
+      'spark.art.desc': 'Cada ferramenta abre uma porta diferente para pensar em 3D — geometria, raciocínio espacial e resolução de problemas. Guias e desafios incluídos para o professor.',
 
 
-      'spark.wk.eyebrow': '/ 03 — WORKSHOPS',
+      'spark.wk.eyebrow': '/ 03 — FORMAÇÃO E WORKSHOPS',
 
 
-      'spark.wk.h2': 'Leva a estação <em>para a sala.</em>',
+      'spark.wk.h2': 'Levar o spark <em>para a escola.</em>',
 
 
-      'spark.wk.desc': 'Sessões formativas prontas a dinamizar — para turmas, equipas docentes ou comunidades escolares.',
+      'spark.wk.desc': 'Sessões presenciais para equipas docentes e turmas, ajustadas ao calendário de cada escola.',
 
 
-      'spark.w1.h': 'Workshops STEAM',
+      'spark.w1.h': 'Formação de professores',
 
 
-      'spark.w1.p': 'Atividades práticas com os artefactos do estúdio: da primeira peça impressa em 3D ao primeiro protótipo testado.',
+      'spark.w1.p': 'Para equipas do 1.º ao 3.º ciclo: explorar as quatro ferramentas, preparar a impressão e planear a primeira aula com os alunos. 3 h ou 6 h, presencial. Disponível como ação de curta duração para centros de formação.',
 
 
-      'spark.w2.h': 'Capacitação de professores',
+      'spark.w2.h': 'Workshop de turma',
 
 
-      'spark.w2.p': 'Formação para equipas docentes: usar IA e ferramentas digitais como fundação da prática letiva, não como enfeite.',
+      'spark.w2.p': '90 minutos a 2 horas, até 25 alunos, com o professor ao lado. Cada aluno sai com a sua primeira peça desenhada e impressa.',
 
 
-      'spark.w3.h': 'Design thinking em sala',
+      'spark.w3.h': 'IA na prática docente',
 
 
-      'spark.w3.p': 'Guiões prontos para dinamizar ideação com turmas — do desafio ao protótipo testável.',
+      'spark.w3.p': 'Para professores de todos os ciclos: usar IA para preparar materiais e projetos escolares, com direção humana e sentido crítico. Formato à medida.',
 
 
-      'spark.cta.h2': 'Vamos montar<br><em>uma sessão.</em>',
+      'spark.cta.h2': 'Vamos marcar<br><em>a primeira aula.</em>',
+
+
+
+
+      'spark.hero.try': 'Experimentar o Explora3D →',
+
+
+
+
+      'spark.hero.book': 'Pedir formação ou workshop',
+
+
+
+
+      'spark.cta.p': 'Professor: experimente o Explora3D com a sua turma — é gratuito e funciona já. Escola, agrupamento ou centro de formação: escreva-nos e preparamos uma sessão à medida do vosso calendário.',
+
+
+
+
+      'spark.cta.book': 'Pedir formação ↗',
+
+
+
+
+
+
+      'spark.video.cap': 'O Explora3D em 2 minutos: o que os alunos aprendem, as quatro ferramentas e como funciona na sala de aula.',
+
+
+
+
+
+
+      'r.explora3d': '8–14 ANOS · GRATUITO · CÓDIGO ABERTO',
+
+
+
+
+
+
+      'pj.explora3d': 'Do primeiro traço a um objeto em 3D: quatro ferramentas no navegador para os alunos explorarem a geometria, resolverem desafios e descobrirem o que conseguem criar. Reúne e substitui o 3D Monco e o StampForge.',
+
+
+
+
+
+
+      'spark.t1.h': 'Area — desenhar e materializar',
+
+
+
+
+
+
+      'spark.t1.p': 'Um desenho transforma-se num relevo pronto a imprimir: um carimbo, uma placa, uma pequena peça.',
+
+
+
+
+
+
+      'spark.t2.h': 'Volume — combinar e construir',
+
+
+
+
+
+
+      'spark.t2.p': 'Juntar formas, atribuir alturas e abrir furos, alternando entre o desenho e a vista 3D.',
+
+
+
+
+
+
+      'spark.t3.h': 'Revolve — rodar e transformar',
+
+
+
+
+
+
+      'spark.t3.p': 'Um perfil roda sobre um eixo e nasce um sólido: vasos, peões, taças.',
+
+
+
+
+
+
+      'spark.t4.h': 'Voxel — construir e apresentar',
+
+
+
+
+
+
+      'spark.t4.p': 'Construir por blocos, inventar personagens e criar uma animação da construção.',
 
 
 
@@ -1408,19 +1505,19 @@
 
 
 
-      'lab.spark.tag': 'STEAM learning.',
+      'lab.spark.tag': '3D in the classroom.',
 
 
-      'lab.spark.desc': 'Activities, tools and STEAM workshops for students and teachers: ideation, innovation, design thinking, digital fabrication and AI in education.',
+      'lab.spark.desc': 'Explora3D: free tools, ready-made activities and teacher training to bring 3D modelling and printing into the classroom, for ages 8 to 14.',
 
 
-      'lab.spark.c1': 'STEAM workshops',
+      'lab.spark.c1': 'Explora3D',
 
 
-      'lab.spark.c2': 'design thinking',
+      'lab.spark.c2': 'ages 8–14',
 
 
-      'lab.spark.c3': 'digital fabrication',
+      'lab.spark.c3': 'teacher training',
 
 
       'lab.spark.c4': 'AI in the classroom',
@@ -1711,10 +1808,10 @@
       'r.rbac': 'DOCUMENTATION · BETA',
 
 
-      'r.3d': 'EDUCATION · BETA',
+      'r.3d': 'AGES 6–10 · 2 H · BETA',
 
 
-      'r.stampforge': '3D PRINTING · BETA',
+      'r.stampforge': 'AGES 10–12 · 90 MIN · BETA',
 
 
       'r.kerf': 'SAMPLER · V1.0',
@@ -1738,88 +1835,185 @@
       /* spark */
 
 
-      'pj.3d': 'Introduces 3D-print modelling to primary-school pupils and anyone who has never modelled: in a 2-hour session, each one gets their first project printed. A simple extrude-and-cut workflow, with project management through the teacher\'s room.',
+      'pj.3d': 'The first 3D-printed piece: pupils draw in 2D, colour sets the height, and the model is ready to print. In a 2-hour session, everyone gets their first project printed. The teacher follows the class’s work in a dedicated room.',
 
 
-      'pj.stampforge': 'Browser-based stamp designer: draw or import SVG, export a print-ready STL for 3D printing.',
+      'pj.stampforge': 'My own stamp: each pupil draws a symbol and StampForge turns it into a print-ready stamp. Connects drawing, geometry and making in a single activity.',
 
 
-      'spark.hero.title': 'The station of <em>STEAM learning.</em>',
+      'spark.hero.title': 'A first <em>3D</em> lesson, without fear.',
 
 
-      'spark.hero.sub': 'Activities, tools and STEAM workshops for students and teachers — skill-building in ideation, innovation, design thinking, digital fabrication and the use of AI in education and the classroom.',
+      'spark.hero.sub': 'Free tools and ready-made activities to bring 3D modelling and printing into the classroom, for ages 8 to 14 — even if you have never modelled.',
 
 
-      'spark.m.eyebrow': '/ 01 — WHAT YOU LEARN HERE',
+      'spark.m.eyebrow': '/ 01 — WHY IT WORKS IN CLASS',
 
 
-      'spark.m.h2': 'A vector of <em>content and learning.</em>',
+      'spark.m.h2': 'Built for the teacher, <em>not the technician.</em>',
 
 
-      'spark.m.desc': 'spark concentrates the studio\'s educational side: design methodologies converted into classroom experiences.',
+      'spark.m.desc': 'From first click to finished object in a single session, with what the school already has.',
 
 
-      'spark.v1.h': 'Ideation and design thinking',
+      'spark.v1.h': 'In the browser, nothing to install',
 
 
-      'spark.v1.p': 'Methods to turn a blank page into a concept: structured brainstorming, rapid prototyping and decision with criteria.',
+      'spark.v1.p': 'Runs on the school’s computers and tablets. Nothing to install, nothing to configure.',
 
 
-      'spark.v2.h': 'Digital fabrication',
+      'spark.v2.h': 'Free and open source',
 
 
-      'spark.v2.p': 'From drawing to object: modelling for 3D printing and cutting, with workflows a classroom can follow in a single session.',
+      'spark.v2.p': 'Free to use in class. No licences, no per-pupil costs.',
 
 
-      'spark.v3.h': 'AI in education',
+      'spark.v3.h': 'With or without a printer',
 
 
-      'spark.v3.p': 'How to use AI to create materials, support learning and accelerate school projects — with human direction and critical sense.',
+      'spark.v3.p': 'Learning happens on screen. When the school has a printer — including those in digital education labs — projects export print-ready STL files.',
 
 
-      'spark.v4.h': 'Ultra-fast prototyping',
+      'spark.v4.h': 'Built-in classroom',
 
 
-      'spark.v4.p': 'The experiment → discard → repeat cycle, taught in practice: that\'s how you create in the age of AI.',
+      'spark.v4.p': 'The teacher sets a challenge and shares a code; pupils join, work and submit. The teacher follows drafts and submissions.',
 
 
-      'spark.art.eyebrow': '/ 02 — ARTEFACTS',
+      'spark.art.eyebrow': '/ 02 — EXPLORA3D',
 
 
-      'spark.art.h2': 'Artefacts of the <em>cycle.</em>',
+      'spark.art.h2': 'One suite, <em>four ways to create.</em>',
 
 
-      'spark.art.desc': 'Tools born from experiments with students and teachers. Each one supports a complete learning session.',
+      'spark.art.desc': 'Each tool opens a different door into thinking in 3D — geometry, spatial reasoning and problem solving. Guides and challenges included for the teacher.',
 
 
-      'spark.wk.eyebrow': '/ 03 — WORKSHOPS',
+      'spark.wk.eyebrow': '/ 03 — TRAINING AND WORKSHOPS',
 
 
-      'spark.wk.h2': 'Bring the station <em>into the classroom.</em>',
+      'spark.wk.h2': 'Bring spark <em>to your school.</em>',
 
 
-      'spark.wk.desc': 'Hands-on training sessions, ready to run — for classes, teaching teams or school communities.',
+      'spark.wk.desc': 'In-person sessions for teaching teams and classes, fitted to each school’s calendar.',
 
 
-      'spark.w1.h': 'STEAM workshops',
+      'spark.w1.h': 'Teacher training',
 
 
-      'spark.w1.p': 'Hands-on activities with the studio\'s artefacts: from the first 3D-printed piece to the first tested prototype.',
+      'spark.w1.p': 'For primary and lower-secondary teams: exploring the four tools, preparing the print and planning the first lesson with pupils. 3 h or 6 h, in person. Can be run as a short course through teacher training centres.',
 
 
-      'spark.w2.h': 'Teacher training',
+      'spark.w2.h': 'Class workshop',
 
 
-      'spark.w2.p': 'Training for teaching teams: use AI and digital tools as the foundation of teaching practice, not as decoration.',
+      'spark.w2.p': '90 minutes to 2 hours, up to 25 pupils, with their teacher alongside. Each pupil leaves with their first designed and printed piece.',
 
 
-      'spark.w3.h': 'Design thinking in class',
+      'spark.w3.h': 'AI in teaching practice',
 
 
-      'spark.w3.p': 'Ready-made scripts to run ideation with classes — from challenge to testable prototype.',
+      'spark.w3.p': 'For teachers at every level: using AI to prepare materials and school projects, with human direction and critical sense. Tailored format.',
 
 
-      'spark.cta.h2': 'Let\'s set up<br><em>a session.</em>',
+      'spark.cta.h2': 'Let’s book<br><em>the first lesson.</em>',
+
+
+
+
+      'spark.hero.try': 'Try Explora3D →',
+
+
+
+
+      'spark.hero.book': 'Request training or a workshop',
+
+
+
+
+      'spark.cta.p': 'Teachers: try Explora3D with your class — it is free and works right away. Schools and teacher training centres: write to us and we will prepare a session around your calendar.',
+
+
+
+
+      'spark.cta.book': 'Request training ↗',
+
+
+
+
+
+
+      'spark.video.cap': 'Explora3D in 2 minutes (in Portuguese, with subtitles): what pupils learn, the four tools and how it works in class.',
+
+
+
+
+
+
+      'r.explora3d': 'AGES 8–14 · FREE · OPEN SOURCE',
+
+
+
+
+
+
+      'pj.explora3d': 'From the first stroke to a 3D object: four browser tools for pupils to explore geometry, solve challenges and discover what they can make. Brings together and replaces 3D Monco and StampForge.',
+
+
+
+
+
+
+      'spark.t1.h': 'Area — draw and materialise',
+
+
+
+
+
+
+      'spark.t1.p': 'A drawing becomes a print-ready relief: a stamp, a badge, a small piece.',
+
+
+
+
+
+
+      'spark.t2.h': 'Volume — combine and build',
+
+
+
+
+
+
+      'spark.t2.p': 'Combine shapes, set heights and cut holes, switching between drawing and 3D view.',
+
+
+
+
+
+
+      'spark.t3.h': 'Revolve — rotate and transform',
+
+
+
+
+
+
+      'spark.t3.p': 'A profile turns around an axis and a solid appears: vases, spinning tops, bowls.',
+
+
+
+
+
+
+      'spark.t4.h': 'Voxel — build and present',
+
+
+
+
+
+
+      'spark.t4.p': 'Build with blocks, invent characters and animate the build.',
 
 
 

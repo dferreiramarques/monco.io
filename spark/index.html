@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>spark — aprender fazendo — monco.io</title>
-  <meta name="description" content="Atividades, ferramentas e workshops STEAM para alunos e professores: ideação, design thinking, fabricação digital e IA em formação.">
-  <meta property="og:title" content="spark.monco.io — aprender fazendo">
+  <title>spark — 3D na sala de aula — monco.io</title>
+  <meta name="description" content="Explora3D: ferramentas gratuitas, atividades e formação de professores para levar a modelação e a impressão 3D à sala de aula, dos 8 aos 14 anos.">
+  <meta property="og:title" content="spark.monco.io — primeira aula de 3D, sem medo">
   <meta property="og:type" content="website">
   <meta name="theme-color" content="#0a0a0a">
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='10' fill='%23ff6b35'/%3E%3C/svg%3E">
@@ -37,12 +37,23 @@
   <!-- ============ HERO ============ -->
   <header class="lab-hero">
     <div class="lab-domain" data-reveal>spark.monco.io</div>
-    <h1 data-reveal data-i18n-html="spark.hero.title">A estação das <em>aprendizagens STEAM.</em></h1>
-    <p class="lab-lede" data-reveal data-i18n="spark.hero.sub">Atividades, ferramentas e workshops STEAM para alunos e professores.</p>
+    <h1 data-reveal data-i18n-html="spark.hero.title">Primeira aula de <em>3D,</em> sem medo.</h1>
+    <p class="lab-lede" data-reveal data-i18n="spark.hero.sub">Ferramentas gratuitas e atividades prontas para levar a modelação e a impressão 3D à sala de aula, dos 8 aos 14 anos — mesmo para quem nunca modelou.</p>
     <div class="m-more" data-reveal style="margin-top:28px;">
-      <a class="btn btn-ghost" data-magnetic="0.2" href="../index.html" data-i18n="cta.secondary">← voltar ao estúdio</a>
+      <a class="btn btn-primary" data-magnetic="0.3" href="https://explora3d.monco.io/" target="_blank" rel="noopener" data-i18n="spark.hero.try">Experimentar o Explora3D →</a>
+      <a class="btn btn-ghost" data-magnetic="0.2" href="#formacao" data-i18n="spark.hero.book">Pedir formação ou workshop</a>
     </div>
   </header>
+
+  <!-- ============ VÍDEO ============ -->
+  <section class="section" id="video" style="padding-top:0;">
+    <div class="spark-video" data-reveal>
+      <video controls playsinline preload="metadata" poster="../assets/img/explora3d-video-poster.jpg" width="1920" height="1080">
+        <source src="../assets/videos/explora3d.mp4" type="video/mp4">
+      </video>
+      <p class="spark-video-cap" data-i18n="spark.video.cap">O Explora3D em 2 minutos: o que os alunos aprendem, as quatro ferramentas e como funciona na sala de aula.</p>
+    </div>
+  </section>
 
   <!-- ============ 01 O QUE SE APRENDE ============ -->
   <section class="section">
@@ -73,28 +84,14 @@
       <p class="section-desc" data-i18n="spark.art.desc">Ferramentas nascidas de experimentos com alunos e professores.</p>
     </div>
     <div class="portfolio lab-products">
-      <a href="https://3d.monco.io/" target="_blank" rel="noopener" class="proj" data-reveal>
+      <a href="https://explora3d.monco.io/" target="_blank" rel="noopener" class="proj proj-feature" data-reveal>
         <div class="proj-visual">
-          <img src="../assets/img/3dmonco.jpg" alt="3D Monco" loading="lazy" width="960" height="600">
+          <img src="../assets/img/explora3d.jpg" alt="Explora3D — Area, Volume, Revolve e Voxel" loading="lazy" width="960" height="600">
         </div>
         <div class="proj-body">
-          <div class="proj-meta" data-i18n="r.3d">EDUCAÇÃO · BETA</div>
-          <h4>3D Monco</h4>
-          <p data-i18n="pj.3d"></p>
-          <div class="proj-foot">
-            <span data-i18n="pf.live">ver ao vivo</span>
-            <span class="proj-link">abrir →</span>
-          </div>
-        </div>
-      </a>
-      <a href="http://stampforge.monco.io/" target="_blank" rel="noopener" class="proj" data-reveal>
-        <div class="proj-visual">
-          <img src="../assets/img/stampforge.jpg" alt="StampForge" loading="lazy" width="960" height="600">
-        </div>
-        <div class="proj-body">
-          <div class="proj-meta" data-i18n="r.stampforge">IMPRESSÃO 3D · BETA</div>
-          <h4>StampForge</h4>
-          <p data-i18n="pj.stampforge"></p>
+          <div class="proj-meta" data-i18n="r.explora3d">8–14 ANOS · GRATUITO · CÓDIGO ABERTO</div>
+          <h4>Explora3D</h4>
+          <p data-i18n="pj.explora3d"></p>
           <div class="proj-foot">
             <span data-i18n="pf.live">ver ao vivo</span>
             <span class="proj-link">abrir →</span>
@@ -102,10 +99,16 @@
         </div>
       </a>
     </div>
+    <div class="lab-vectors" style="margin-top:24px;">
+      <div class="principle" data-reveal><h5 data-i18n="spark.t1.h">Area — desenhar e materializar</h5><p data-i18n="spark.t1.p"></p></div>
+      <div class="principle" data-reveal><h5 data-i18n="spark.t2.h">Volume — combinar e construir</h5><p data-i18n="spark.t2.p"></p></div>
+      <div class="principle" data-reveal><h5 data-i18n="spark.t3.h">Revolve — rodar e transformar</h5><p data-i18n="spark.t3.p"></p></div>
+      <div class="principle" data-reveal><h5 data-i18n="spark.t4.h">Voxel — construir e apresentar</h5><p data-i18n="spark.t4.p"></p></div>
+    </div>
   </section>
 
   <!-- ============ 03 WORKSHOPS ============ -->
-  <section class="section" style="border-top:1px solid var(--border);">
+  <section class="section" id="formacao" style="border-top:1px solid var(--border);">
     <div class="section-head" data-reveal>
       <div>
         <div class="eyebrow" data-i18n="spark.wk.eyebrow">/ 03 — WORKSHOPS</div>
@@ -135,11 +138,11 @@
   <!-- ============ CTA ============ -->
   <section class="cta">
     <div class="cta-bg" style="background:radial-gradient(ellipse at center, rgba(255,107,53,.08) 0%, transparent 60%);"></div>
-    <h2 data-i18n-html="spark.cta.h2">Vamos montar<br><em>uma sessão.</em></h2>
-    <p data-i18n="cta.p"></p>
+    <h2 data-i18n-html="spark.cta.h2">Vamos marcar<br><em>a primeira aula.</em></h2>
+    <p data-i18n="spark.cta.p"></p>
     <div class="cta-actions">
-      <a class="btn btn-primary" data-magnetic="0.3" href="https://www.linkedin.com/in/dferreiramarques/" target="_blank" rel="noopener" data-i18n="cta.linkedin">LinkedIn ↗</a>
-      <a class="btn btn-ghost" data-magnetic="0.2" href="mailto:hello@monco.io" data-i18n="cta.email">hello@monco.io</a>
+      <a class="btn btn-primary" data-magnetic="0.3" href="https://explora3d.monco.io/" target="_blank" rel="noopener" data-i18n="spark.hero.try">Experimentar o Explora3D →</a>
+      <a class="btn btn-ghost" data-magnetic="0.2" href="mailto:hello@monco.io?subject=spark%20%E2%80%94%20forma%C3%A7%C3%A3o%20%2F%20workshop" data-i18n="spark.cta.book">Pedir formação ↗</a>
     </div>
   </section>
 

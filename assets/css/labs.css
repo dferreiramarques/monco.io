@@ -293,3 +293,20 @@ body.lab .cyc:first-child, body.lab .cyc:nth-last-child(2) { border-color: rgba(
   .cyc { padding-bottom: 26px; }
   .cyc-loop { flex-direction: column; align-items: flex-start; gap: 6px; }
 }
+
+/* spark — cartão de destaque (Explora3D): ocupa a linha inteira, imagem à esquerda */
+.lab-products .proj-feature { grid-column: 1 / -1; flex-direction: row; }
+.lab-products .proj-feature .proj-visual { flex: 0 0 52%; border-bottom: 0; border-right: 1px solid var(--border); }
+.lab-products .proj-feature .proj-body { display: flex; flex-direction: column; justify-content: center; padding: 32px; }
+.lab-products .proj-feature h4 { font-size: 1.6rem; }
+.lab-products .proj-feature p { font-size: 1rem; }
+@media (max-width: 860px) {
+  .lab-products .proj-feature { flex-direction: column; }
+  .lab-products .proj-feature .proj-visual { flex: none; border-right: 0; border-bottom: 1px solid var(--border); }
+  .lab-products .proj-feature .proj-body { padding: 20px; }
+}
+
+/* spark — vídeo do Explora3D */
+.spark-video { max-width: 1100px; margin: 0 auto; }
+.spark-video video { width: 100%; height: auto; display: block; border-radius: var(--f-r8, 10px); border: 1px solid var(--border); box-shadow: var(--f-shadow8, 0 8px 28px rgba(0,0,0,.35)); background: #000; }
+.spark-video-cap { margin-top: 14px; text-align: center; color: var(--text-dim, #9a9a9a); font-size: .95rem; }
