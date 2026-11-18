@@ -181,7 +181,7 @@
       'lab.spark.tag': 'Educação para a tecnologia.',
 
 
-      'lab.spark.desc': 'Produtos, atividades e consultoria para escolas e professores. Em destaque: Explora3D, 3D na sala de aula dos 8 aos 14 anos.',
+      'lab.spark.desc': 'Produtos, atividades e consultoria para escolas e professores. Em destaque: Explora3D, 3D na sala de aula do 1.º ao 3.º ciclo.',
 
 
       'lab.spark.c1': 'Explora3D',
@@ -878,7 +878,7 @@
 
 
 
-      'spark.ex.desc': 'O primeiro produto do Spark: uma suite gratuita, no navegador, para levar a modelação e a impressão 3D a alunos dos 8 aos 14 anos — mesmo com professores que nunca modelaram.',
+      'spark.ex.desc': 'O primeiro produto do Spark: uma suite gratuita, no navegador, para levar a modelação e a impressão 3D a alunos do 1.º ao 3.º ciclo — mesmo com professores que nunca modelaram.',
 
 
 
@@ -906,7 +906,7 @@
 
 
 
-      'r.explora3d': '8–14 ANOS · GRATUITO · CÓDIGO ABERTO',
+      'r.explora3d': '1.º AO 3.º CICLO · GRATUITO · CÓDIGO ABERTO',
 
 
 
@@ -1641,7 +1641,7 @@
       'lab.spark.tag': 'Education for technology.',
 
 
-      'lab.spark.desc': 'Products, activities and consultancy for schools and teachers. Featured: Explora3D, 3D in the classroom for ages 8–14.',
+      'lab.spark.desc': 'Products, activities and consultancy for schools and teachers. Featured: Explora3D, 3D in the classroom for grades 1 to 9.',
 
 
       'lab.spark.c1': 'Explora3D',
@@ -2188,7 +2188,7 @@
 
 
 
-      'spark.ex.desc': 'Spark’s first product: a free browser suite that brings 3D modelling and printing to pupils aged 8 to 14 — even with teachers who have never modelled.',
+      'spark.ex.desc': 'Spark’s first product: a free browser suite that brings 3D modelling and printing to pupils in grades 1 to 9 — even with teachers who have never modelled.',
 
 
 
@@ -2216,7 +2216,7 @@
 
 
 
-      'r.explora3d': 'AGES 8–14 · FREE · OPEN SOURCE',
+      'r.explora3d': 'GRADES 1–9 · FREE · OPEN SOURCE',
 
 
 
