@@ -46,3 +46,7 @@ assets/js/i18n.js    TODOS os textos do site (PT/EN)
 assets/css/main.css  estilos base (partilham todos)
 assets/css/labs.css  theming por laboratório (body.lab + --lab)
 ```
+
+## Privacidade
+
+Nada do que crias é enviado para servidores: os dados ficam no teu browser. Política de privacidade: <https://www.monco.io/privacy.html>
