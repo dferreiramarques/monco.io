@@ -505,7 +505,7 @@
       'm.s3.t.r3e': '2 · Priorizar', 'm.s3.t.r3m': 'Gestão de produto / priorização (RICE, WSJF, Kano) + backlog refinement',
 
 
-      'm.s3.t.r3s': '<b><a href="https://roadmaps.monco.io/" target="_blank" rel="noopener">Roadmaps</a></b> — taxonomia firme do estúdio, horizontes S/M/L, matriz com eixo de alavanca, apetite',
+      'm.s3.t.r3s': '<b><a href="https://roadmaps.monco.io/" target="_blank" rel="noopener">Roadmaps</a></b> — features em Now / Next / Later, etiquetadas com a taxonomia do projecto; cada incremento do Taskboards liga-se a uma',
 
 
       'm.s3.t.r4e': '3 · Construir', 'm.s3.t.r4m': 'Scrum (sprints, backlog) + Kanban (fluxo) + gestão de defeitos do XP',
@@ -1911,7 +1911,7 @@
 
       'm.s3.t.r3m': 'Product management / prioritisation (RICE, WSJF, Kano) + backlog refinement',
 
-      'm.s3.t.r3s': '<b><a href="https://roadmaps.monco.io/" target="_blank" rel="noopener">Roadmaps</a></b> — the studio\'s firm taxonomy, S/M/L horizons, matrix with a leverage axis, appetite',
+      'm.s3.t.r3s': '<b><a href="https://roadmaps.monco.io/" target="_blank" rel="noopener">Roadmaps</a></b> — features in Now / Next / Later, tagged with the project\'s taxonomy; each Taskboards increment links to one',
 
       'm.s3.t.r4e': '3 · Build',
 
