@@ -493,7 +493,7 @@
       'm.s3.t.r1e': '0 · Configurar', 'm.s3.t.r1m': 'Contrato do engajamento / project charter',
 
 
-      'm.s3.t.r1s': '<b>Ciclo</b> · nova — ficha de ciclo fechável + painel de gates e métricas',
+      'm.s3.t.r1s': '<b><a href="https://nimble.monco.io/" target="_blank" rel="noopener">Casca</a></b> — o projecto integrado: conta monco, bootstrap canvas, equipa e acessos; abre cada app sobre a sua fatia do projecto',
 
 
       'm.s3.t.r2e': '1 · Idear', 'm.s3.t.r2m': 'Design Thinking / Double Diamond',
@@ -511,28 +511,28 @@
       'm.s3.t.r4e': '3 · Construir', 'm.s3.t.r4m': 'Scrum (sprints, backlog) + Kanban (fluxo) + gestão de defeitos do XP',
 
 
-      'm.s3.t.r4s': '<b><a href="https://taskboards.monco.io/" target="_blank" rel="noopener">Taskboards</a></b> — tarefa de uma frase + ficha de contexto de IA + nota de bugs',
+      'm.s3.t.r4s': '<b><a href="https://taskboards.monco.io/" target="_blank" rel="noopener">Taskboards</a></b> — incrementos ligados a uma feature do roadmap, com objectivo e prazo; fluxo To Do · In Progress · Done',
 
 
       'm.s3.t.r5e': '4 · Validar', 'm.s3.t.r5m': 'Lean Startup (Build–Measure–Learn) + Lean UX',
 
 
-      'm.s3.t.r5s': '<b>Veredicto</b> · nova — ledger de hipóteses falsificáveis: uma sessão, um sinal, um veredicto, uma acção',
+      'm.s3.t.r5s': '<b><a href="https://veredicto.monco.io/" target="_blank" rel="noopener">Veredicto</a></b> — hipóteses com métrica obrigatória, sessões de teste e, no fim de cada incremento, perseverar / ajustar / matar',
 
 
       'm.s3.t.r6e': '5 · Lançar', 'm.s3.t.r6m': 'Customer Development e release management',
 
 
-      'm.s3.t.r6s': '<b>Finale</b> · nova — checklist da régua do aberto + release derivado do ciclo + licenças do contrato',
+      'm.s3.t.r6s': '<b>Lançar</b> · em construção — release notes e página pública gerados dos cartões Done e dos veredictos',
 
 
       'm.s3.t.r7e': 'T · Ensina', 'm.s3.t.r7m': 'docs-as-code, ADRs, Definition of Done',
 
 
-      'm.s3.t.r7s': '<b>Captura</b> · nova (CLI) + fundação privada — capturar já formaliza; o mapa alimenta o próximo ciclo',
+      'm.s3.t.r7s': '<b>Ensinar</b> · em construção — README, registo de decisões e releases gerados do projecto, a cada release',
 
 
-      'm.s3.t.out': 'A premissa de desenho: uma app só existe se o seu artefacto cruza um gate do ciclo; os dados ficam com o operador, em ficheiros, com exportação por defeito.',
+      'm.s3.t.out': 'A premissa de desenho: cada app vive sozinha, com os dados nas mãos do operador; num projecto integrado, a Casca liga-as por id — nunca por cópia — e o projecto exporta-se de volta para os ficheiros das apps standalone.',
 
 
       'm.s4.eyebrow': '/ 05 — TRANSPARÊNCIA',
@@ -647,6 +647,10 @@
 
 
       'r.sprint': 'WORKSHOP · BETA',
+
+      'r.casca': 'PROJECTOS INTEGRADOS · BETA',
+
+      'r.veredicto': 'VALIDAÇÃO · V1',
 
 
       'r.podcast': 'ÁUDIO · BETA',
@@ -984,13 +988,17 @@
       'pj.roadmaps': 'Roadmaps Now / Next / Later, sem prometer datas. Privado por defeito, partilha-se com um link ou embed, e os dados ficam no teu Google Drive.',
 
 
-      'pf1.p': 'O Kanban mais simples: To Do, In Progress, Done. Sem perda de tempo nem complexidade desnecessária; uma ferramenta que trabalha para a tua produtividade.',
+      'pf1.p': 'O Kanban mais simples: To Do, In Progress, Done. Sem perda de tempo nem complexidade desnecessária. Num projecto monco, cada board pode ser um incremento ligado ao roadmap, que o Veredicto valida.',
 
 
       'pj.rbac': 'Documenta roles e permissões de uma app de forma simples, editável e fácil de partilhar com a equipa. Nasceu de um reverse engineering de um RBAC sem documentação.',
 
 
       'pj.sprint': 'Um Design Sprint de 5 dias condensado em 8 horas (mais 8 opcionais), com IA e team building, para dar agilidade à equipa na resolução de problemas complexos de negócio. Traz o guião do facilitador, passo a passo.',
+
+      'pj.casca': 'O hub dos projectos monco: conta monco, bootstrap canvas, equipa com papéis e alocação, acessos por app. Abre o Taskboards e o Veredicto sobre o mesmo projecto, ligados por id, e exporta tudo para as apps standalone.',
+
+      'pj.veredicto': 'Hipóteses com métrica obrigatória, sessões de teste curtas — uma sessão, um sinal, um veredicto — e, no fim de cada incremento, a decisão perseverar / ajustar / matar com o porquê guardado. Os dados ficam no teu browser.',
 
 
       'nimble.hero.title': 'A estação da <em>produtividade acelerada por IA.</em>',
@@ -1038,7 +1046,7 @@
       'nimble.art.h2': 'Artefactos do <em>ciclo.</em>',
 
 
-      'nimble.art.desc': 'Ferramentas nascidas de processos reais de equipa. Cada uma cobre uma fase da entrega: pensar, planear, executar, documentar, acelerar.',
+      'nimble.art.desc': 'Ferramentas nascidas de processos reais de equipa. Cada uma cobre uma fase da entrega e vive sozinha; a Casca junta-as num projecto integrado.',
 
 
       'nimble.cta.h2': 'Vamos acelerar<br><em>a tua equipa.</em>',
@@ -1871,6 +1879,66 @@
 
       'm.s3.h2': 'AI is a <em>lever</em>.',
 
+      'm.s3.p1': 'AI is a cadence lever. What would take a solo developer days takes hours in a directed session — and the real gain isn\'t only speed: <em>it\'s more test cycles in the same project.</em>',
+
+      'm.s3.p2': 'Whoever directs doesn\'t rewrite: they decide, by testing. And the artefacts of the ideation step serve twice — they are thinking for me and a specification for the AI. A concept that can\'t be diagrammed isn\'t clear enough to direct execution.',
+
+      'm.s3.p3': 'And the longer the studio runs, the more the method serves to share the knowledge it generates.',
+
+      'm.s3.h3': 'How the market covers the cycle — and how the suite does.',
+
+      'm.s3.intro': 'The method carries the genes of the methodologies that converged into it — Design Thinking to ideate, product management to prioritise, Scrum and Kanban to build, Lean Startup to close, docs-as-code to distil — in dual-track mode: continuous discovery feeding incremental delivery. The market covers the same sequence with one paid tool per stage. The nimble suite covers it another way: <em>one app per stage, one data space, one operator.</em>',
+
+      'm.s3.t.h1': 'Stage',
+
+      'm.s3.t.h2': 'Methodology',
+
+      'm.s3.t.h3': 'In the nimble suite',
+
+      'm.s3.t.r1e': '0 · Set up',
+
+      'm.s3.t.r1m': 'Engagement contract / project charter',
+
+      'm.s3.t.r1s': '<b><a href="https://nimble.monco.io/" target="_blank" rel="noopener">Casca</a></b> — the integrated project: monco account, bootstrap canvas, team and access; opens each app on its own slice of the project',
+
+      'm.s3.t.r2e': '1 · Ideate',
+
+      'm.s3.t.r2m': 'Design Thinking / Double Diamond',
+
+      'm.s3.t.r2s': '<b><a href="https://diagramico.monco.io/" target="_blank" rel="noopener">Diagramico</a></b> — concept card with mandatory non-goals + diagram v1',
+
+      'm.s3.t.r3e': '2 · Prioritise',
+
+      'm.s3.t.r3m': 'Product management / prioritisation (RICE, WSJF, Kano) + backlog refinement',
+
+      'm.s3.t.r3s': '<b><a href="https://roadmaps.monco.io/" target="_blank" rel="noopener">Roadmaps</a></b> — the studio\'s firm taxonomy, S/M/L horizons, matrix with a leverage axis, appetite',
+
+      'm.s3.t.r4e': '3 · Build',
+
+      'm.s3.t.r4m': 'Scrum (sprints, backlog) + Kanban (flow) + XP defect management',
+
+      'm.s3.t.r4s': '<b><a href="https://taskboards.monco.io/" target="_blank" rel="noopener">Taskboards</a></b> — increments linked to a roadmap feature, with a goal and a deadline; To Do · In Progress · Done flow',
+
+      'm.s3.t.r5e': '4 · Validate',
+
+      'm.s3.t.r5m': 'Lean Startup (Build–Measure–Learn) + Lean UX',
+
+      'm.s3.t.r5s': '<b><a href="https://veredicto.monco.io/" target="_blank" rel="noopener">Veredicto</a></b> — hypotheses with a mandatory metric, test sessions and, at the end of each increment, persevere / adjust / kill',
+
+      'm.s3.t.r6e': '5 · Launch',
+
+      'm.s3.t.r6m': 'Customer Development and release management',
+
+      'm.s3.t.r6s': '<b>Launch</b> · in progress — release notes and a public page generated from the Done cards and the verdicts',
+
+      'm.s3.t.r7e': 'T · Teach',
+
+      'm.s3.t.r7m': 'docs-as-code, ADRs, Definition of Done',
+
+      'm.s3.t.r7s': '<b>Teach</b> · in progress — README, decision log and releases generated from the project at every release',
+
+      'm.s3.t.out': 'The design premise: every app stands alone, with the data in the operator\'s hands; in an integrated project the Casca links them by id — never by copy — and the project exports back to the standalone apps\' files.',
+
 
       'm.s4.eyebrow': '/ 05 — TRANSPARENCY',
 
@@ -1957,6 +2025,10 @@
 
 
       'r.sprint': 'WORKSHOP · BETA',
+
+      'r.casca': 'INTEGRATED PROJECTS · BETA',
+
+      'r.veredicto': 'VALIDATION · V1',
 
 
       'r.podcast': 'AUDIO · BETA',
@@ -2294,13 +2366,17 @@
       'pj.roadmaps': 'Now / Next / Later roadmaps, without promising dates. Private by default, shared with a link or embed, and the data lives in your own Google Drive.',
 
 
-      'pf1.p': 'The simplest Kanban: To Do, In Progress, Done. No wasted time or needless complexity; a tool that works for your productivity.',
+      'pf1.p': 'The simplest Kanban: To Do, In Progress, Done. No wasted time or needless complexity. In a monco project, each board can be an increment linked to the roadmap, validated in Veredicto.',
 
 
       'pj.rbac': 'Document an app\'s roles and permissions in a simple, editable way that\'s easy to share with the team. Born from reverse-engineering an undocumented RBAC.',
 
 
       'pj.sprint': 'A 5-day Design Sprint condensed into 8 hours (plus 8 optional), with AI and team building, to make your team more agile at solving complex business problems. Comes with a step-by-step facilitator script.',
+
+      'pj.casca': 'The hub for monco projects: monco account, bootstrap canvas, team with roles and allocation, per-app access. Opens Taskboards and Veredicto on the same project, linked by id, and exports everything back to the standalone apps.',
+
+      'pj.veredicto': 'Hypotheses with a mandatory metric, short test sessions — one session, one signal, one verdict — and, at the end of each increment, the persevere / adjust / kill decision with the reason kept. Your data stays in your browser.',
 
 
       'nimble.hero.title': 'The station of <em>AI-accelerated productivity.</em>',
@@ -2348,7 +2424,7 @@
       'nimble.art.h2': 'Artefacts of the <em>cycle.</em>',
 
 
-      'nimble.art.desc': 'Tools born from real team processes. Each covers one phase of delivery: think, plan, execute, document, accelerate.',
+      'nimble.art.desc': 'Tools born from real team processes. Each covers one phase of delivery and stands alone; the Casca brings them together in an integrated project.',
 
 
       'nimble.cta.h2': 'Let\'s accelerate<br><em>your team.</em>',
