@@ -499,7 +499,7 @@
       'm.s3.t.r2e': '1 · Idear', 'm.s3.t.r2m': 'Design Thinking / Double Diamond',
 
 
-      'm.s3.t.r2s': '<b><a href="https://diagramico.monco.io/" target="_blank" rel="noopener">Diagramico</a></b> — cartão de conceito com non-goals obrigatório + diagrama v1',
+      'm.s3.t.r2s': '<b><a href="https://diagramico.monco.io/" target="_blank" rel="noopener">Diagramico</a></b> — fluxos, jornadas e mapas do projecto, cada diagrama ligado a uma feature do roadmap',
 
 
       'm.s3.t.r3e': '2 · Priorizar', 'm.s3.t.r3m': 'Gestão de produto / priorização (RICE, WSJF, Kano) + backlog refinement',
@@ -1905,7 +1905,7 @@
 
       'm.s3.t.r2m': 'Design Thinking / Double Diamond',
 
-      'm.s3.t.r2s': '<b><a href="https://diagramico.monco.io/" target="_blank" rel="noopener">Diagramico</a></b> — concept card with mandatory non-goals + diagram v1',
+      'm.s3.t.r2s': '<b><a href="https://diagramico.monco.io/" target="_blank" rel="noopener">Diagramico</a></b> — the project’s flows, journeys and maps, each diagram linked to a roadmap feature',
 
       'm.s3.t.r3e': '2 · Prioritise',
 
