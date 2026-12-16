@@ -310,11 +310,10 @@ body.lab .cyc:first-child, body.lab .cyc:nth-last-child(2) { border-color: rgba(
 /* ===================== Hub — project map (/ 04 O MAPA) ===================== */
 .dir {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  grid-template-columns: repeat(4, 1fr);
   gap: 14px;
   align-items: start;
 }
-.dir-col--misc { --lcol: var(--text-dim); }
 .dir-col {
   border: 1px solid var(--f-stroke1);
   border-radius: 16px;
@@ -329,12 +328,6 @@ body.lab .cyc:first-child, body.lab .cyc:nth-last-child(2) { border-color: rgba(
   letter-spacing: -0.03em;
   color: var(--lcol);
   margin-bottom: 12px;
-}
-.dir-sub {
-  display: block;
-  margin: -8px 0 12px;
-  font-size: 11px;
-  color: var(--text-faint);
 }
 .dir ul { list-style: none; margin: 0; padding: 0; }
 .dir li + li { border-top: 1px solid var(--border); }
@@ -355,3 +348,5 @@ body.lab .cyc:first-child, body.lab .cyc:nth-last-child(2) { border-color: rgba(
   letter-spacing: 0.04em;
   color: var(--text-faint);
 }
+@media (max-width: 980px) { .dir { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 560px) { .dir { grid-template-columns: 1fr; } }

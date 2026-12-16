@@ -1424,6 +1424,17 @@ body::before {
   transition: color .2s;
 }
 .foot-links a:hover { color: var(--accent); }
+.foot-tools {
+  flex-basis: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border);
+}
+.foot-tools-label { color: var(--text-dim); letter-spacing: 0.04em; }
+.foot-tools a { color: var(--text-faint); transition: color .2s; }
+.foot-tools a:hover { color: var(--accent); }
 
 /* ===================== Reveal animation ===================== */
 [data-reveal] {

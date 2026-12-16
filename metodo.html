@@ -14,31 +14,8 @@
     /* O autor do método */
     .m-id {
       display: grid;
-      grid-template-columns: 300px 1fr;
-      gap: 44px;
-      align-items: center;
-      max-width: 1040px;
-      margin: 0 auto;
-    }
-    .m-id-fig { margin: 0; }
-    .m-id-img {
-      display: block;
-      width: 100%;
-      aspect-ratio: 4 / 5;
-      object-fit: cover;
-      border-radius: 16px;
-      border: 1px solid var(--f-stroke1);
-      background: var(--f-bg3);
-      box-shadow: var(--f-shadow16);
-    }
-    .m-id-cap {
-      font-family: 'IBM Plex Sans', system-ui, sans-serif;
-      font-size: 10px;
-      color: var(--text-faint);
-      text-transform: uppercase;
-      letter-spacing: 0.14em;
-      margin-top: 12px;
-      line-height: 1.6;
+      grid-template-columns: 1fr;
+      max-width: 760px;
     }
     .m-id-h2 {
       font-family: 'IBM Plex Sans', system-ui, sans-serif;
@@ -58,10 +35,6 @@
     }
     .m-id-copy p strong { color: var(--text); font-weight: 500; }
     .m-id-actions { margin-top: 22px; }
-    @media (max-width: 900px) {
-      .m-id { grid-template-columns: 1fr; gap: 28px; }
-      .m-id-fig { max-width: 340px; }
-    }
 
     /* Componentes metodo-live adaptados às classes do site */
     .principle p b { color: var(--text); font-weight: 500; }
@@ -144,10 +117,6 @@
   <!-- ============ O AUTOR DO MÉTODO ============ -->
   <section class="section" style="border-top:1px solid var(--border);">
     <div class="m-id" data-reveal>
-      <figure class="m-id-fig">
-        <img class="m-id-img" src="assets/img/david.jpg" alt="David Ferreira Marques" width="800" height="1000" loading="lazy">
-        <figcaption class="m-id-cap" data-i18n="m.id.cap">DAVID FERREIRA MARQUES · DIRECTOR DO ESTÚDIO</figcaption>
-      </figure>
       <div class="m-id-copy">
         <div class="eyebrow" data-i18n="m.id.eyebrow">/ QUEM ASSINA</div>
         <h2 class="m-id-h2" data-i18n-html="m.id.h2">Atrás do estúdio há <em>um percurso inteiro.</em></h2>
@@ -392,6 +361,14 @@
       <a href="cv/pt.html">CV · PT</a>
       <a href="cv/en.html">CV · EN</a>
       <a href="mailto:hello@monco.io">hello@monco.io</a>
+    </div>
+    <div class="foot-tools">
+      <span class="foot-tools-label" data-i18n="map.misc">monco tools</span>
+      <a href="https://condominio.monco.io/" target="_blank" rel="noopener">Condomínio</a>
+      <a href="https://queridodiario.monco.io/" target="_blank" rel="noopener">Querido Diário</a>
+      <a href="https://kit72h.monco.io/" target="_blank" rel="noopener">Kit 72h</a>
+      <a href="https://emojiwall.monco.io/" target="_blank" rel="noopener">EmojiWall</a>
+      <a href="https://qrcodes.monco.io/" target="_blank" rel="noopener">QR Codes</a>
     </div>
   </footer>
 
