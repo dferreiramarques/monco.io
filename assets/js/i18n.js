@@ -1553,10 +1553,19 @@
       'eq.jedit.p': '2020 — 2021',
 
 
-      'eq.jedit.t': 'Tutor',
+      'eq.jedit.t': 'Tutor & Júri — UX Foundations',
 
 
       'eq.jedit.org': 'EDIT. — Disruptive Digital Education · Porto',
+
+
+      'eq.jedit.d': 'Tutoria e avaliação nos cursos intensivos de UX Foundations. Acompanhamento dos alunos ao longo do projeto, do problema ao protótipo, e participação no júri das apresentações finais.',
+
+
+      'eq.tg.mentor': 'Mentoria',
+
+
+      'eq.tg.assess': 'Avaliação',
 
 
       'eq.j6.h1': 'Dinamização de workshops de ideação e validação de produto para financiamento',
@@ -3105,10 +3114,19 @@
       'eq.jedit.p': '2020 — 2021',
 
 
-      'eq.jedit.t': 'Tutor',
+      'eq.jedit.t': 'Tutor & Jury — UX Foundations',
 
 
       'eq.jedit.org': 'EDIT. — Disruptive Digital Education · Porto',
+
+
+      'eq.jedit.d': 'Tutoring and assessment on the UX Foundations intensive courses. Guided students through their projects, from problem to prototype, and sat on the jury for the final presentations.',
+
+
+      'eq.tg.mentor': 'Mentoring',
+
+
+      'eq.tg.assess': 'Assessment',
 
 
       'eq.j6.h1': 'Running ideation and product validation workshops for funding',
