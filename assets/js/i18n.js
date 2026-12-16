@@ -1463,7 +1463,7 @@
 
 
 
-      'eq.j3.p': '2023 — 2025',
+      'eq.j3.p': '2024 — 2025',
 
 
       'eq.j3.org': 'FARFETCH · Porto',
@@ -1487,7 +1487,7 @@
 
 
 
-      'eq.j4.p': '2022 — 2024',
+      'eq.j4.p': '2020 — 2024',
 
 
       'eq.j4.org': 'FARFETCH · Porto',
@@ -1538,7 +1538,7 @@
 
 
 
-      'eq.j6.p': '2019 — 2020',
+      'eq.j6.p': '2019',
 
 
       'eq.j6.org': 'Surf & Code · Matosinhos — Londres',
@@ -1548,6 +1548,15 @@
 
 
       'eq.j6.d': 'Gestão da equipa de design de produto de uma aceleradora de startups. Responsável pela cadência operacional de sprints, qualidade de entrega e alinhamento entre stakeholders internacionais.',
+
+
+      'eq.jedit.p': '2020 — 2021',
+
+
+      'eq.jedit.t': 'Tutor',
+
+
+      'eq.jedit.org': 'EDIT. — Disruptive Digital Education · Porto',
 
 
       'eq.j6.h1': 'Dinamização de workshops de ideação e validação de produto para financiamento',
@@ -1562,7 +1571,7 @@
 
 
 
-      'eq.j7.p': '2016 — 2019',
+      'eq.j7.p': '2017 — 2019',
 
 
       'eq.j7.org': 'Namecheap · Porto (remoto)',
@@ -3006,7 +3015,7 @@
 
 
 
-      'eq.j3.p': '2023 — 2025',
+      'eq.j3.p': '2024 — 2025',
 
 
       'eq.j3.org': 'FARFETCH · Porto',
@@ -3030,7 +3039,7 @@
 
 
 
-      'eq.j4.p': '2022 — 2024',
+      'eq.j4.p': '2020 — 2024',
 
 
       'eq.j4.org': 'FARFETCH · Porto',
@@ -3081,7 +3090,7 @@
 
 
 
-      'eq.j6.p': '2019 — 2020',
+      'eq.j6.p': '2019',
 
 
       'eq.j6.org': 'Surf & Code · Matosinhos — London',
@@ -3091,6 +3100,15 @@
 
 
       'eq.j6.d': 'Managing the product design team of a startup accelerator. Responsible for sprint cadence, delivery quality and alignment between international stakeholders.',
+
+
+      'eq.jedit.p': '2020 — 2021',
+
+
+      'eq.jedit.t': 'Tutor',
+
+
+      'eq.jedit.org': 'EDIT. — Disruptive Digital Education · Porto',
 
 
       'eq.j6.h1': 'Running ideation and product validation workshops for funding',
@@ -3105,7 +3123,7 @@
 
 
 
-      'eq.j7.p': '2016 — 2019',
+      'eq.j7.p': '2017 — 2019',
 
 
       'eq.j7.org': 'Namecheap · Porto (remote)',
