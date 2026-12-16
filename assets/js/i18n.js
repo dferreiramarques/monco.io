@@ -1079,7 +1079,7 @@
       'r.manteiga': 'MULTI-FX DE BATERIA · WEB AUDIO',
 
 
-      'pj.manteiga': 'Cadeia de efeitos para bateria no browser: carrega um loop, ouve a demo ou processa ao vivo a entrada do microfone ou da interface de áudio.',
+      'pj.manteiga': 'Cadeia de efeitos para bateria no browser: sub e ruído nos transientes, pitch, reverb, compressão paralela e saturação, num loop teu, na demo ou ao vivo. Exporta o loop em WAV e guarda os teus presets.',
 
 
       'r.rudimentos': 'BATERISTA VIRTUAL · WAV + MIDI',
@@ -2631,7 +2631,7 @@
       'r.manteiga': 'DRUM MULTI-FX · WEB AUDIO',
 
 
-      'pj.manteiga': 'A drum effects chain in the browser: load a loop, play the demo or process a live input from your microphone or audio interface.',
+      'pj.manteiga': 'A drum effects chain in the browser: sub and noise on the transients, pitch, reverb, parallel compression and saturation, on your own loop, the demo or a live input. Exports the loop as WAV and saves your presets.',
 
 
       'r.rudimentos': 'VIRTUAL DRUMMER · WAV + MIDI',
