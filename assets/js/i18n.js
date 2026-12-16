@@ -265,7 +265,7 @@
       /* ── Home: 04 para quem ── */
 
 
-      'aud.eyebrow': '/ 04 — PARA QUEM',
+      'aud.eyebrow': '/ 05 — PARA QUEM',
 
 
       'aud.h2': 'Duas portas para o <em>mesmo estúdio.</em>',
@@ -289,7 +289,7 @@
       /* ── Home: CTA ── */
 
 
-      'cta.eyebrow': '/ 05 — PARCERIAS',
+      'cta.eyebrow': '/ 06 — PARCERIAS',
 
 
       'cta.h2': 'Junta-te à<br><em>revolução.</em>',
@@ -1064,6 +1064,171 @@
       'pj.warf': 'Converte o sinal do teu microfone em notas MIDI, com um fluxo áudio/MIDI pensado para improvisação em tempo real. VST3 gratuito, app desktop e app no browser.',
 
 
+      'r.voltaseq': 'SEQUENCIADOR MIDI · BROWSER',
+
+
+      'pj.voltaseq': 'Sequenciador MIDI de loops em várias pistas, no browser: desenha notas, grava a partir do teclado e envia os loops para os sintetizadores da tua mesa — ou começa pelo sintetizador incorporado.',
+
+
+      'r.fx': 'PLUGINS VST3 · CLAP · CÓDIGO ABERTO',
+
+
+      'pj.fx': 'Pedais e outro hardware de áudio modelados andar a andar, a partir do esquema elétrico. Cada modelo é um plugin para a tua DAW, e o mesmo motor corre dentro do Kerf.',
+
+
+      'r.manteiga': 'MULTI-FX DE BATERIA · WEB AUDIO',
+
+
+      'pj.manteiga': 'Cadeia de efeitos para bateria no browser: carrega um loop, ouve a demo ou processa ao vivo a entrada do microfone ou da interface de áudio.',
+
+
+      'r.rudimentos': 'BATERISTA VIRTUAL · WAV + MIDI',
+
+
+      'pj.rudimentos': 'Esboça partes de bateria com rudimentos e ouve-as tocadas por um baterista acústico, indie, eletrónico ou de percussão. Exporta WAV 24-bit e MIDI.',
+
+
+      'r.sidstation': 'EDITOR DE SINTETIZADOR · WEB MIDI',
+
+
+      'pj.sidstation': 'Editor de som e biblioteca de patches para a Elektron SidStation (1999), o sintetizador com chip SID que nunca teve editor no computador. Corre no browser e fala com o sinte por MIDI.',
+
+
+      'r.volcasample': 'KORG VOLCA SAMPLE 2 · USB',
+
+
+      'pj.volcasample': 'Grava, prepara e envia samples para o KORG volca sample 2 por USB, e gere, guarda e repõe os seus 200 slots, sem a ferramenta oficial.',
+
+
+      'r.tempo': 'METRÓNOMO · APP WEB',
+
+
+      'pj.tempo': 'Metrónomo em português, pensado para o telemóvel: converte as indicações de andamento da partitura numa pulsação audível. Instala-se como app.',
+
+
+      'r.kanbi': 'KAMISHIBAI · LOCAL-FIRST',
+
+
+      'pj.kanbi': 'Quadro kamishibai digital: cada cartão passa de vermelho a verde quando a tarefa está feita e volta ao início em cada ciclo — semanal, mensal ou anual.',
+
+
+      'spark.mx.eyebrow': '/ 05 — MAIS PARA A SALA DE AULA',
+
+
+      'spark.mx.h2': 'Outros artefactos <em>da estação.</em>',
+
+
+      'spark.mx.desc': 'Recursos prontos a usar, do planeamento da aula ao estudo em casa.',
+
+
+      'r.microbit': 'ATIVIDADES · MICRO:BIT · MAKECODE',
+
+
+      'pj.microbit': 'Planos de sessão testados em sala com micro:bit: o que dizer, quando, com que material, e o código pronto a colar no MakeCode. Em português e de acesso livre.',
+
+
+      'r.prepara': '5.º AO 9.º ANO · CARTÕES DE REVISÃO',
+
+
+      'pj.prepara': 'Cartões de revisão organizados por ano e por disciplina, para estudar no telemóvel. Instala-se como app.',
+
+
+      'map.eyebrow': '/ 04 — O MAPA',
+
+
+      'map.h2': 'Tudo o que está <em>no ar.</em>',
+
+
+      'map.desc': 'Cada projecto publicado em monco.io, arrumado pela estação de onde partiu.',
+
+
+      'map.misc': 'monco tools',
+
+
+      'map.misc.sub': 'pequenas ferramentas do dia a dia',
+
+
+      'd.explora3d': '3D na sala de aula',
+
+
+      'd.microbit': 'atividades com micro:bit',
+
+
+      'd.prepara': 'cartões de revisão',
+
+
+      'd.casca': 'o hub dos projectos',
+
+
+      'd.taskboards': 'kanban rápido',
+
+
+      'd.kanbi': 'kamishibai por ciclos',
+
+
+      'd.roadmaps': 'agora, a seguir, depois',
+
+
+      'd.diagramico': 'fluxos que viram documentação',
+
+
+      'd.veredicto': 'testar apostas e decidir',
+
+
+      'd.rbac': 'quem pode fazer o quê',
+
+
+      'd.sprint': 'sprints com IA',
+
+
+      'd.kerf': 'sampler e sequenciador',
+
+
+      'd.warf': 'áudio → MIDI',
+
+
+      'd.voltaseq': 'sequenciador MIDI de loops',
+
+
+      'd.fx': 'plugins de pedais modelados',
+
+
+      'd.manteiga': 'multi-fx de bateria',
+
+
+      'd.rudimentos': 'baterista virtual',
+
+
+      'd.sidstation': 'editor para a SidStation',
+
+
+      'd.volcasample': 'samples para o volca sample 2',
+
+
+      'd.podcast': 'gravar e editar podcasts',
+
+
+      'd.tempo': 'metrónomo',
+
+
+      'd.bitnik': 'plataforma de jogos',
+
+
+      'd.condominio': 'gestão de condomínio',
+
+
+      'd.diario': 'diário pessoal privado',
+
+
+      'd.kit72h': 'emergência familiar',
+
+
+      'd.emojiwall': 'wallpapers com emojis',
+
+
+      'd.qrcodes': 'gerador de QR code',
+
+
       'lp5.p': 'Grava e edita podcasts no browser, sem instalar nada, para qualquer escola produzir e partilhar áudio sem meios especiais. Pronto a gravar, com ferramentas de edição pensadas para quem não é técnico.',
 
 
@@ -1733,7 +1898,7 @@
       /* ── Home: 04 audiences ── */
 
 
-      'aud.eyebrow': '/ 04 — FOR WHOM',
+      'aud.eyebrow': '/ 05 — FOR WHOM',
 
 
       'aud.h2': 'Two doors into the <em>same studio.</em>',
@@ -1757,7 +1922,7 @@
       /* ── Home: CTA ── */
 
 
-      'cta.eyebrow': '/ 05 — PARTNERSHIPS',
+      'cta.eyebrow': '/ 06 — PARTNERSHIPS',
 
 
       'cta.h2': 'Join the<br><em>revolution.</em>',
@@ -2440,6 +2605,171 @@
 
 
       'pj.warf': 'Turns your microphone signal into MIDI notes, with an audio/MIDI workflow built for real-time improvisation. Free VST3, desktop app and browser app.',
+
+
+      'r.voltaseq': 'MIDI SEQUENCER · BROWSER',
+
+
+      'pj.voltaseq': 'A multi-track MIDI loop sequencer in the browser: draw notes, record from your keyboard and send your loops to the synths on your desk — or start with the built-in synth.',
+
+
+      'r.fx': 'VST3 · CLAP PLUGINS · OPEN SOURCE',
+
+
+      'pj.fx': 'Pedals and other audio hardware modelled stage by stage from the schematic. Each model ships as a plugin for your DAW, and the same engine runs inside Kerf.',
+
+
+      'r.manteiga': 'DRUM MULTI-FX · WEB AUDIO',
+
+
+      'pj.manteiga': 'A drum effects chain in the browser: load a loop, play the demo or process a live input from your microphone or audio interface.',
+
+
+      'r.rudimentos': 'VIRTUAL DRUMMER · WAV + MIDI',
+
+
+      'pj.rudimentos': 'Sketch drum parts with rudiments and hear them played by an acoustic, indie, electronic or percussion drummer. Exports 24-bit WAV and MIDI.',
+
+
+      'r.sidstation': 'SYNTH EDITOR · WEB MIDI',
+
+
+      'pj.sidstation': 'Sound editor and patch librarian for the Elektron SidStation (1999), the SID-chip synth that never had a computer editor. Runs in the browser and talks to the synth over MIDI.',
+
+
+      'r.volcasample': 'KORG VOLCA SAMPLE 2 · USB',
+
+
+      'pj.volcasample': 'Record, prepare and send samples to the KORG volca sample 2 over USB, and manage, back up and restore its 200 slots, without the official tool.',
+
+
+      'r.tempo': 'METRONOME · WEB APP',
+
+
+      'pj.tempo': 'A metronome built for the phone that turns the tempo markings on the score into an audible pulse. Installs as an app.',
+
+
+      'r.kanbi': 'KAMISHIBAI · LOCAL-FIRST',
+
+
+      'pj.kanbi': 'A digital kamishibai board: each card flips from red to green when the task is done and resets at the start of every cycle — weekly, monthly or yearly.',
+
+
+      'spark.mx.eyebrow': '/ 05 — MORE FOR THE CLASSROOM',
+
+
+      'spark.mx.h2': 'Other artefacts <em>from the station.</em>',
+
+
+      'spark.mx.desc': 'Ready-to-use resources, from planning the lesson to studying at home.',
+
+
+      'r.microbit': 'ACTIVITIES · MICRO:BIT · MAKECODE',
+
+
+      'pj.microbit': 'Classroom-tested micro:bit session plans: what to say, when, with which materials, and the code ready to paste into MakeCode. In Portuguese and free to use.',
+
+
+      'r.prepara': 'GRADES 5–9 · REVISION CARDS',
+
+
+      'pj.prepara': 'Revision cards organised by school year and subject, to study on the phone. Installs as an app.',
+
+
+      'map.eyebrow': '/ 04 — THE MAP',
+
+
+      'map.h2': 'Everything that is <em>live.</em>',
+
+
+      'map.desc': 'Every project published on monco.io, sorted by the station it came from.',
+
+
+      'map.misc': 'monco tools',
+
+
+      'map.misc.sub': 'small everyday tools',
+
+
+      'd.explora3d': '3D in the classroom',
+
+
+      'd.microbit': 'micro:bit activities',
+
+
+      'd.prepara': 'revision cards',
+
+
+      'd.casca': 'the projects hub',
+
+
+      'd.taskboards': 'fast kanban',
+
+
+      'd.kanbi': 'kamishibai in cycles',
+
+
+      'd.roadmaps': 'now, next, later',
+
+
+      'd.diagramico': 'flows that become docs',
+
+
+      'd.veredicto': 'test bets and decide',
+
+
+      'd.rbac': 'who can do what',
+
+
+      'd.sprint': 'AI-assisted sprints',
+
+
+      'd.kerf': 'sampler and sequencer',
+
+
+      'd.warf': 'audio → MIDI',
+
+
+      'd.voltaseq': 'MIDI loop sequencer',
+
+
+      'd.fx': 'modelled pedal plugins',
+
+
+      'd.manteiga': 'drum multi-fx',
+
+
+      'd.rudimentos': 'virtual drummer',
+
+
+      'd.sidstation': 'SidStation editor',
+
+
+      'd.volcasample': 'samples for the volca sample 2',
+
+
+      'd.podcast': 'record and edit podcasts',
+
+
+      'd.tempo': 'metronome',
+
+
+      'd.bitnik': 'games platform',
+
+
+      'd.condominio': 'condo management',
+
+
+      'd.diario': 'private personal diary',
+
+
+      'd.kit72h': 'family emergency kit',
+
+
+      'd.emojiwall': 'emoji wallpapers',
+
+
+      'd.qrcodes': 'QR code generator',
 
 
       'lp5.p': 'Record and edit podcasts in the browser, with nothing to install, so any school can produce and share audio without special equipment. Ready to record, with editing tools made for non-technical people.',

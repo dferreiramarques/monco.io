@@ -305,3 +305,53 @@ body.lab .cyc:first-child, body.lab .cyc:nth-last-child(2) { border-color: rgba(
   .lab-products .proj-feature .proj-visual { flex: none; border-right: 0; border-bottom: 1px solid var(--border); }
   .lab-products .proj-feature .proj-body { padding: 20px; }
 }
+
+
+/* ===================== Hub — project map (/ 04 O MAPA) ===================== */
+.dir {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 14px;
+  align-items: start;
+}
+.dir-col--misc { --lcol: var(--text-dim); }
+.dir-col {
+  border: 1px solid var(--f-stroke1);
+  border-radius: 16px;
+  background: var(--f-bg3);
+  padding: 22px 20px 14px;
+}
+.dir-name {
+  display: inline-block;
+  font-family: 'IBM Plex Sans', system-ui, sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  color: var(--lcol);
+  margin-bottom: 12px;
+}
+.dir-sub {
+  display: block;
+  margin: -8px 0 12px;
+  font-size: 11px;
+  color: var(--text-faint);
+}
+.dir ul { list-style: none; margin: 0; padding: 0; }
+.dir li + li { border-top: 1px solid var(--border); }
+.dir li a {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2px;
+  padding: 10px 0;
+  color: var(--text);
+  transition: color var(--f-fast) var(--f-ease);
+}
+.dir li a:hover .dir-t { color: var(--lcol); }
+.dir-t { font-size: 14px; font-weight: 500; }
+.dir-d { font-size: 12px; color: var(--text-dim); }
+.dir-h {
+  font-family: 'IBM Plex Sans', system-ui, sans-serif;
+  font-size: 10px;
+  letter-spacing: 0.04em;
+  color: var(--text-faint);
+}
