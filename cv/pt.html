@@ -97,12 +97,23 @@
   .dot.filled { background: var(--accent); }
 
   @media print {
-    body { background: white; }
-    .page { max-width: 100%; }
+    @page { size: A4 portrait; margin: 14mm 0 12mm; }
+    @page :first { margin-top: 0; }
+    html, body { background: white; }
+    body { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .cv-back { display: none !important; }
+    .page { max-width: 100%; min-height: 0; }
     .header { padding: 40px 48px 32px; }
-    .main { padding: 36px 48px 48px; }
-    .sidebar { padding: 36px 28px 48px; }
+    .main { padding: 36px 48px 0; }
+    .sidebar { padding: 36px 28px 0; }
     .name { font-size: 38px; }
+    .job, .education-item, .skill-group, .lang-item, .highlights li { break-inside: avoid; page-break-inside: avoid; }
+    .section-label { break-after: avoid; page-break-after: avoid; }
+    .job-header, .job-org { break-after: avoid; page-break-after: avoid; }
+    a { color: inherit; }
+    .sidebar .section { break-inside: avoid; page-break-inside: avoid; }
+    .section { margin-bottom: 36px; }
+    .job { margin-bottom: 22px; padding-bottom: 22px; }
   }
 </style>
 </head>
@@ -384,7 +395,7 @@
   </div>
 </div>
 
-<a href="../index.html" style="position:fixed;bottom:28px;right:28px;z-index:999;display:flex;align-items:center;gap:8px;background:#0D0D0D;color:#F5F0E8;font-family:monospace;font-size:11px;letter-spacing:1px;text-transform:uppercase;text-decoration:none;padding:10px 16px;border:1px solid rgba(255,255,255,0.1);box-shadow:0 4px 20px rgba(0,0,0,0.18);" onmouseover="this.style.background='#FF3B1F'" onmouseout="this.style.background='#0D0D0D'">← Index</a>
+<a class="cv-back" href="../index.html" style="position:fixed;bottom:28px;right:28px;z-index:999;display:flex;align-items:center;gap:8px;background:#0D0D0D;color:#F5F0E8;font-family:monospace;font-size:11px;letter-spacing:1px;text-transform:uppercase;text-decoration:none;padding:10px 16px;border:1px solid rgba(255,255,255,0.1);box-shadow:0 4px 20px rgba(0,0,0,0.18);" onmouseover="this.style.background='#FF3B1F'" onmouseout="this.style.background='#0D0D0D'">← Index</a>
 
 </body>
 </html>

@@ -1424,17 +1424,36 @@ body::before {
   transition: color .2s;
 }
 .foot-links a:hover { color: var(--accent); }
-.foot-tools {
+.foot-made {
   flex-basis: 100%;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 18px;
-  padding-top: 14px;
+  display: grid;
+  grid-template-columns: 140px repeat(5, 1fr);
+  gap: 18px 24px;
+  padding-top: 20px;
   border-top: 1px solid var(--border);
 }
-.foot-tools-label { color: var(--text-dim); letter-spacing: 0.04em; }
-.foot-tools a { color: var(--text-faint); transition: color .2s; }
-.foot-tools a:hover { color: var(--accent); }
+.foot-made-label { color: var(--text-dim); letter-spacing: 0.04em; }
+.foot-made-col { display: flex; flex-direction: column; gap: 6px; }
+.foot-made .foot-made-h {
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  margin-bottom: 2px;
+  color: var(--text-dim);
+}
+.foot-made .foot-made-h--spark  { color: #ff6b35; }
+.foot-made .foot-made-h--nimble { color: #4ade80; }
+.foot-made .foot-made-h--wave   { color: #67e8f9; }
+.foot-made .foot-made-h--ludens { color: #e879f9; }
+.foot-made a { color: var(--text-faint); transition: color .2s; }
+.foot-made a.foot-made-h:hover { opacity: .8; }
+.foot-made a:not(.foot-made-h):hover { color: var(--accent); }
+@media (max-width: 900px) {
+  .foot-made { grid-template-columns: repeat(3, 1fr); }
+  .foot-made-label { grid-column: 1 / -1; }
+}
+@media (max-width: 520px) {
+  .foot-made { grid-template-columns: repeat(2, 1fr); }
+}
 
 /* ===================== Reveal animation ===================== */
 [data-reveal] {

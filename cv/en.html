@@ -45,7 +45,9 @@
       break-after: page;
       break-inside: avoid;
     }
-    .page:last-child { page-break-after: auto; break-after: auto; }
+    .page:last-of-type { page-break-after: auto; break-after: auto; }
+    .cv-back { display: none !important; }
+    body { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
   }
 
   /* ── HEADER ── */
@@ -420,6 +422,6 @@
   </div>
 </div>
 
-<a href="../index.html" style="position:fixed;bottom:28px;right:28px;z-index:999;display:flex;align-items:center;gap:8px;background:#0D0D0D;color:#F5F0E8;font-family:monospace;font-size:11px;letter-spacing:1px;text-transform:uppercase;text-decoration:none;padding:10px 16px;border:1px solid rgba(255,255,255,0.1);box-shadow:0 4px 20px rgba(0,0,0,0.18);" onmouseover="this.style.background='#FF3B1F'" onmouseout="this.style.background='#0D0D0D'">← Index</a>
+<a class="cv-back" href="../index.html" style="position:fixed;bottom:28px;right:28px;z-index:999;display:flex;align-items:center;gap:8px;background:#0D0D0D;color:#F5F0E8;font-family:monospace;font-size:11px;letter-spacing:1px;text-transform:uppercase;text-decoration:none;padding:10px 16px;border:1px solid rgba(255,255,255,0.1);box-shadow:0 4px 20px rgba(0,0,0,0.18);" onmouseover="this.style.background='#FF3B1F'" onmouseout="this.style.background='#0D0D0D'">← Index</a>
 </body>
 </html>
